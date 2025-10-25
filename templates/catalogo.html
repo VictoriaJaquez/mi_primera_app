@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título de la página</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles7styles.css') }}">
+</head>
+<body>
+
+    <h1>Mis skin de roblox</h1>
+    <p>Este seria un catalogo de mis skin favoritas de roblox jiji</p>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <a href="{{ url_for('favorito') }}">Favorito</a>
+    <a href="{{ url_for('inicio') }}">Inicio</a>
+
+    <div class="centrar">
+        <div>
+            <h1>Skin another</h1>
+            <img src="{{ url_for('static', filename='images/skin_another.png') }}" alt="">
+        </div>
+        
+        <div>
+            <h1>Skin vaquerita</h1>
+            <img src="{{ url_for('static', filename='images/skin_vaquerita.png') }}" alt="">
+        </div>
+
+        <div>
+            <h1>Skin tocinita</h1>
+            <img src="{{ url_for('static', filename='images/skin_tocinita.png') }}" alt="">
+        </div>
+
+    </div>
+
+</body>
+</html>
